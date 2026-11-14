@@ -1,3 +1,5 @@
+import AIDReportKit
+import AIDReportUI
 import Charts
 import SwiftDate
 import SwiftUI
@@ -18,6 +20,7 @@ extension Stat {
         @State var state = StateModel()
         @State private var selectedView: StateModel.StatisticViewType = .glucose
         @State private var isGlucoseDaySelected: Bool = false
+        @State private var showReportExport = false
 
         private var intervalOptions: [Stat.StateModel.StatsTimeIntervalWithToday] {
             state.selectedGlucoseChartType == .percentileByDay || state.selectedGlucoseChartType == .distributionByDay
@@ -62,6 +65,20 @@ extension Stat {
                         Text("Close")
                             .foregroundColor(.tabBar)
                     }
+                }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button(action: { showReportExport = true }) {
+                        Image(systemName: "square.and.arrow.up")
+                    }
+                    .accessibilityLabel("Export statistics report")
+                }
+            }
+            .sheet(isPresented: $showReportExport) {
+                ReportExportView(
+                    presetStore: JSONFileReportPresetStore.applicationSupport(),
+                    background: appState.trioBackgroundColor(for: colorScheme)
+                ) { definition in
+                    try await state.makeAIDReport(definition)
                 }
             }
         }
