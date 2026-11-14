@@ -1135,6 +1135,10 @@
 		CA0924000000000000000004 /* GRIView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0924000000000000000003 /* GRIView.swift */; };
 		CA0924000000000000000006 /* GRICalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0924000000000000000005 /* GRICalculatorTests.swift */; };
 		FF42480CF46A31D00C817D8C /* WatchLogEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5D79872B74ADDBDD11682D0 /* WatchLogEntry.swift */; };
+		DCFBEF2D8A54C48A65B4019B /* AIDReportKit in Frameworks */ = {isa = PBXBuildFile; productRef = 56EC1BE15B30BDE137A9644E /* AIDReportKit */; };
+		6A5E26F57AA779F8CDC7AE8A /* AIDReportUI in Frameworks */ = {isa = PBXBuildFile; productRef = C4CE772A69E7AF3C7EB57514 /* AIDReportUI */; };
+		0A10AE98F20A1DB27CC77E2D /* TrioTherapyDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61EFFFE04679EC0D62281940 /* TrioTherapyDataSource.swift */; };
+		898ED8B22609D3260723B90B /* ReportExportSetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED1C510DA96BBEF83E471E7 /* ReportExportSetup.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -2359,6 +2363,8 @@
 		CA0924000000000000000001 /* GRICalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GRICalculator.swift; sourceTree = "<group>"; };
 		CA0924000000000000000003 /* GRIView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GRIView.swift; sourceTree = "<group>"; };
 		CA0924000000000000000005 /* GRICalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GRICalculatorTests.swift; sourceTree = "<group>"; };
+		61EFFFE04679EC0D62281940 /* TrioTherapyDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrioTherapyDataSource.swift; sourceTree = "<group>"; };
+		1ED1C510DA96BBEF83E471E7 /* ReportExportSetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportExportSetup.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -2414,6 +2420,8 @@
 				E0CC2C5C275B9F0F00A7BC71 /* HealthKit.framework in Frameworks */,
 				CE95BF5D2BA770C300DC3DE3 /* LoopKitUI.framework in Frameworks */,
 				3E28F2AB2EB5337F00FB9EEB /* ConnectIQ in Frameworks */,
+				DCFBEF2D8A54C48A65B4019B /* AIDReportKit in Frameworks */,
+				6A5E26F57AA779F8CDC7AE8A /* AIDReportUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2672,6 +2680,7 @@
 				19F95FF429F10FCF00314DDC /* StatProvider.swift */,
 				19F95FF629F10FEE00314DDC /* StatStateModel.swift */,
 				19F95FF829F10FF600314DDC /* View */,
+				61EFFFE04679EC0D62281940 /* TrioTherapyDataSource.swift */,
 			);
 			path = Stat;
 			sourceTree = "<group>";
@@ -4223,6 +4232,7 @@
 			children = (
 				C2A6D1E32DB1581D0036DB66 /* GlucoseStatsSetup.swift */,
 				BD249DA02D42FD1000412DEB /* TDDSetup.swift */,
+				1ED1C510DA96BBEF83E471E7 /* ReportExportSetup.swift */,
 				BD249D9C2D42FCF300412DEB /* MealStatsSetup.swift */,
 				BD249D982D42FCCA00412DEB /* BolusStatsSetup.swift */,
 				BD249D962D42FCBD00412DEB /* AreaChartSetup.swift */,
@@ -5311,6 +5321,8 @@
 				DD17A0282E3FE0BD008E1BF0 /* SwiftJWT */,
 				3E28F2AA2EB5337F00FB9EEB /* ConnectIQ */,
 				5E12FE112EBC0000000000B1 /* RoundWhiteDiscKit */,
+				56EC1BE15B30BDE137A9644E /* AIDReportKit */,
+				C4CE772A69E7AF3C7EB57514 /* AIDReportUI */,
 			);
 			productName = Trio;
 			productReference = 388E595825AD948C0019842D /* Trio.app */;
@@ -5489,6 +5501,7 @@
 				DD868FD92E381E1C005D3308 /* XCRemoteSwiftPackageReference "Swift-JWT" */,
 				3E28F2A92EB5337F00FB9EEB /* XCRemoteSwiftPackageReference "connectiq-companion-app-sdk-ios" */,
 				5E12FE112EBC0000000000B0 /* XCLocalSwiftPackageReference "RoundWhiteDiscKit" */,
+				A24232F7282C675907B7C369 /* XCLocalSwiftPackageReference "../AIDReportKit" */,
 			);
 			productRefGroup = 388E595925AD948C0019842D /* Products */;
 			projectDirPath = "";
@@ -6505,6 +6518,8 @@
 				AC05A906087DD32A509439F2 /* SendReportView.swift in Sources */,
 				32DC31248CF9E5D252CB85DF /* AppAttestClient.swift in Sources */,
 				C25C56F3172AC94B9048CCED /* SentReports.swift in Sources */,
+				0A10AE98F20A1DB27CC77E2D /* TrioTherapyDataSource.swift in Sources */,
+				898ED8B22609D3260723B90B /* ReportExportSetup.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -7335,6 +7350,10 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = RoundWhiteDiscKit;
 		};
+		A24232F7282C675907B7C369 /* XCLocalSwiftPackageReference "../AIDReportKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../AIDReportKit;
+		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -7475,6 +7494,16 @@
 			isa = XCSwiftPackageProductDependency;
 			package = DD868FD92E381E1C005D3308 /* XCRemoteSwiftPackageReference "Swift-JWT" */;
 			productName = SwiftJWT;
+		};
+		56EC1BE15B30BDE137A9644E /* AIDReportKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A24232F7282C675907B7C369 /* XCLocalSwiftPackageReference "../AIDReportKit" */;
+			productName = AIDReportKit;
+		};
+		C4CE772A69E7AF3C7EB57514 /* AIDReportUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A24232F7282C675907B7C369 /* XCLocalSwiftPackageReference "../AIDReportKit" */;
+			productName = AIDReportUI;
 		};
 /* End XCSwiftPackageProductDependency section */
 
