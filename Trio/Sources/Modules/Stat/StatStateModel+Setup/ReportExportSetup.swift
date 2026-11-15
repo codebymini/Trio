@@ -8,6 +8,11 @@ extension Stat.StateModel {
         let settings = settingsManager.settings
         let options = ReportOptions(
             basalSchedule: BasalSchedule(trioProfile: await provider.basalProfile()),
+            therapySettings: TherapySettingsSnapshot(
+                trio: await provider.therapySettings(),
+                settings: settings,
+                preferences: settingsManager.preferences
+            ),
             metadata: .trio(settings: settings, preferences: settingsManager.preferences, pumpName: provider.pumpName)
         )
         let source = TrioTherapyDataSource(displayUnit: settings.units == .mmolL ? .mmolL : .mgdL)
