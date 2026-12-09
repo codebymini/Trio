@@ -93,6 +93,8 @@
 		4B2E5E56B4A54D5EA8608486 /* LoopKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3818AA4C274C26A300843DB3 /* LoopKit.framework */; };
 		A4CEF7BBB9594AD1A935A000 /* LoopKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3818AA4C274C26A300843DB3 /* LoopKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		1EB5165261AB48C3AB179F12 /* G7SensorKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3B4BA75E2D8DBD690069D5B8 /* G7SensorKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		DCFBEF2D8A54C48A65B4019B /* AIDReportKit in Frameworks */ = {isa = PBXBuildFile; productRef = 56EC1BE15B30BDE137A9644E /* AIDReportKit */; };
+		6A5E26F57AA779F8CDC7AE8A /* AIDReportUI in Frameworks */ = {isa = PBXBuildFile; productRef = C4CE772A69E7AF3C7EB57514 /* AIDReportUI */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -452,6 +454,8 @@
 				E0CC2C5C275B9F0F00A7BC71 /* HealthKit.framework in Frameworks */,
 				CE95BF5D2BA770C300DC3DE3 /* LoopKitUI.framework in Frameworks */,
 				3E28F2AB2EB5337F00FB9EEB /* ConnectIQ in Frameworks */,
+				DCFBEF2D8A54C48A65B4019B /* AIDReportKit in Frameworks */,
+				6A5E26F57AA779F8CDC7AE8A /* AIDReportUI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -645,6 +649,8 @@
 				3B47C60F2DA0A28F00B0E5EF /* FirebaseCrashlytics */,
 				3E28F2AA2EB5337F00FB9EEB /* ConnectIQ */,
 				5E12FE112EBC0000000000B1 /* RoundWhiteDiscKit */,
+				56EC1BE15B30BDE137A9644E /* AIDReportKit */,
+				C4CE772A69E7AF3C7EB57514 /* AIDReportUI */,
 			);
 			productName = Trio;
 			productReference = 388E595825AD948C0019842D /* Trio.app */;
@@ -829,6 +835,7 @@
 				3B47C60E2DA0A28F00B0E5EF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
 				3E28F2A92EB5337F00FB9EEB /* XCRemoteSwiftPackageReference "connectiq-companion-app-sdk-ios" */,
 				5E12FE112EBC0000000000B0 /* XCLocalSwiftPackageReference "RoundWhiteDiscKit" */,
+				A24232F7282C675907B7C369 /* XCLocalSwiftPackageReference "AIDReportKit" */,
 			);
 			productRefGroup = 388E595925AD948C0019842D /* Products */;
 			projectDirPath = "";
@@ -1664,6 +1671,10 @@
 			isa = XCLocalSwiftPackageReference;
 			relativePath = RoundWhiteDiscKit;
 		};
+		A24232F7282C675907B7C369 /* XCLocalSwiftPackageReference "AIDReportKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = AIDReportKit;
+		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
@@ -1752,6 +1763,16 @@
 			isa = XCSwiftPackageProductDependency;
 			package = CEB434FB28B90B7C00B70274 /* XCRemoteSwiftPackageReference "SwiftCharts" */;
 			productName = SwiftCharts;
+		};
+		56EC1BE15B30BDE137A9644E /* AIDReportKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A24232F7282C675907B7C369 /* XCLocalSwiftPackageReference "AIDReportKit" */;
+			productName = AIDReportKit;
+		};
+		C4CE772A69E7AF3C7EB57514 /* AIDReportUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A24232F7282C675907B7C369 /* XCLocalSwiftPackageReference "AIDReportKit" */;
+			productName = AIDReportUI;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

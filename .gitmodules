@@ -62,3 +62,6 @@
 	path = SyaiKit
 	url = https://github.com/nightscout/SyaiKit
 	branch = trio-next-dev
+[submodule "AIDReportKit"]
+	path = AIDReportKit
+	url = https://github.com/codebymini/AIDReportKit.git
